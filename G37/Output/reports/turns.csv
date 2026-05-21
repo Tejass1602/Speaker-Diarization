@@ -1,0 +1,12 @@
+TurnID,FileName,Speaker,StartTimeS,EndTimeS,ClipDurationS,ClusterID,BestMatchName,MatchScore,MatchMargin,LogRmsRatio,DelayMs,SpectralCentroidKHz
+1,turn_01_Speaker2.wav,Speaker2,2.65,20.76,18.11,1,Speaker2,-15.002,8.02,-0.31533,-1.3125,0.51496
+2,turn_02_Speaker3.wav,Speaker3,26.94,35.71,8.77,2,Speaker3,-21.057,10.774,-0.25259,0,0.77588
+3,turn_03_Speaker3.wav,Speaker3,41.27,44.49,3.22,2,Speaker3,-21.057,10.774,-0.25229,0,1.73362
+4,turn_04_Speaker1.wav,Speaker1,48.56,49.63,1.07,3,Speaker1,-21.658,12.848,-0.25363,0,0.79079
+5,turn_05_Speaker1.wav,Speaker1,51.99,53.22,1.23,3,Speaker1,-21.658,12.848,-0.24951,0,0.6985
+6,turn_06_Speaker1.wav,Speaker1,54.82,56.22,1.4,3,Speaker1,-21.658,12.848,-0.25153,0,2.12983
+7,turn_07_Speaker1.wav,Speaker1,61.09,67.58,6.49,3,Speaker1,-21.658,12.848,-0.25033,0,0.91279
+8,turn_08_Speaker2.wav,Speaker2,75.83,81.9,6.07,1,Speaker2,-15.002,8.02,-0.25091,0,0.50695
+9,turn_09_Speaker2.wav,Speaker2,85.46,94.61,9.15,1,Speaker2,-15.002,8.02,-0.25111,0,0.54
+10,turn_10_Speaker3.wav,Speaker3,101.66,110.43,8.77,2,Speaker3,-21.057,10.774,-0.25263,0,0.77301
+11,turn_11_Speaker3.wav,Speaker3,115.99,121.49,5.5,2,Speaker3,-21.057,10.774,-0.2516,0,1.49842

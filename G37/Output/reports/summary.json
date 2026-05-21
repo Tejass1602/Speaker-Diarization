@@ -1,0 +1,261 @@
+{
+  "pipeline": "matlab_sas_turn_pipeline",
+  "sas_concepts_used": [
+    "superposition for microphone mixing",
+    "discrete-time sampling at 16 kHz",
+    "short-time energy based speech detection",
+    "Hamming windowing for frame analysis",
+    "cross-correlation delay features",
+    "Fourier / cepstral template matching",
+    "statistical clustering of speaking turns"
+  ],
+  "inputs": {
+    "mic1": "C:\\Users\\LENOVO\\Desktop\\Sem 4\\SaS\\Project\\final\\Sas_group37\\Input (Microphone)\\a1.mp3",
+    "mic2": "C:\\Users\\LENOVO\\Desktop\\Sem 4\\SaS\\Project\\final\\Sas_group37\\Input (Microphone)\\a2.mp3",
+    "reference_speakers": [
+      "Speaker1",
+      "Speaker2",
+      "Speaker3"
+    ]
+  },
+  "outputs": {
+    "combined_wav": "C:\\Users\\LENOVO\\Desktop\\Sem 4\\SaS\\Project\\final\\Sas_group37\\Output\\combined.wav",
+    "turn_count": 11,
+    "speaker_count_selected": 3,
+    "active_speakers": [
+      "Speaker1",
+      "Speaker2",
+      "Speaker3"
+    ],
+    "inactive_dataset_speakers": [],
+    "xlsx_written": true,
+    "total_speech_duration_s": 69.78
+  },
+  "selection_metrics": {
+    "mean_assignment_score": -19.2392,
+    "avg_margin": 10.5472,
+    "min_margin": 8.0195
+  },
+  "turns": [
+    {
+      "TurnID": 1,
+      "FileName": "turn_01_Speaker2.wav",
+      "Speaker": "Speaker2",
+      "StartTimeS": 2.65,
+      "EndTimeS": 20.76,
+      "ClipDurationS": 18.11,
+      "ClusterID": 1,
+      "BestMatchName": "Speaker2",
+      "MatchScore": -15.002,
+      "MatchMargin": 8.02,
+      "LogRmsRatio": -0.31533,
+      "DelayMs": -1.3125,
+      "SpectralCentroidKHz": 0.51496
+    },
+    {
+      "TurnID": 2,
+      "FileName": "turn_02_Speaker3.wav",
+      "Speaker": "Speaker3",
+      "StartTimeS": 26.94,
+      "EndTimeS": 35.71,
+      "ClipDurationS": 8.77,
+      "ClusterID": 2,
+      "BestMatchName": "Speaker3",
+      "MatchScore": -21.057,
+      "MatchMargin": 10.774,
+      "LogRmsRatio": -0.25259,
+      "DelayMs": 0,
+      "SpectralCentroidKHz": 0.77588
+    },
+    {
+      "TurnID": 3,
+      "FileName": "turn_03_Speaker3.wav",
+      "Speaker": "Speaker3",
+      "StartTimeS": 41.27,
+      "EndTimeS": 44.49,
+      "ClipDurationS": 3.22,
+      "ClusterID": 2,
+      "BestMatchName": "Speaker3",
+      "MatchScore": -21.057,
+      "MatchMargin": 10.774,
+      "LogRmsRatio": -0.25229,
+      "DelayMs": 0,
+      "SpectralCentroidKHz": 1.73362
+    },
+    {
+      "TurnID": 4,
+      "FileName": "turn_04_Speaker1.wav",
+      "Speaker": "Speaker1",
+      "StartTimeS": 48.56,
+      "EndTimeS": 49.63,
+      "ClipDurationS": 1.07,
+      "ClusterID": 3,
+      "BestMatchName": "Speaker1",
+      "MatchScore": -21.658,
+      "MatchMargin": 12.848,
+      "LogRmsRatio": -0.25363,
+      "DelayMs": 0,
+      "SpectralCentroidKHz": 0.79079
+    },
+    {
+      "TurnID": 5,
+      "FileName": "turn_05_Speaker1.wav",
+      "Speaker": "Speaker1",
+      "StartTimeS": 51.99,
+      "EndTimeS": 53.22,
+      "ClipDurationS": 1.23,
+      "ClusterID": 3,
+      "BestMatchName": "Speaker1",
+      "MatchScore": -21.658,
+      "MatchMargin": 12.848,
+      "LogRmsRatio": -0.24951,
+      "DelayMs": 0,
+      "SpectralCentroidKHz": 0.6985
+    },
+    {
+      "TurnID": 6,
+      "FileName": "turn_06_Speaker1.wav",
+      "Speaker": "Speaker1",
+      "StartTimeS": 54.82,
+      "EndTimeS": 56.22,
+      "ClipDurationS": 1.4,
+      "ClusterID": 3,
+      "BestMatchName": "Speaker1",
+      "MatchScore": -21.658,
+      "MatchMargin": 12.848,
+      "LogRmsRatio": -0.25153,
+      "DelayMs": 0,
+      "SpectralCentroidKHz": 2.12983
+    },
+    {
+      "TurnID": 7,
+      "FileName": "turn_07_Speaker1.wav",
+      "Speaker": "Speaker1",
+      "StartTimeS": 61.09,
+      "EndTimeS": 67.58,
+      "ClipDurationS": 6.49,
+      "ClusterID": 3,
+      "BestMatchName": "Speaker1",
+      "MatchScore": -21.658,
+      "MatchMargin": 12.848,
+      "LogRmsRatio": -0.25033,
+      "DelayMs": 0,
+      "SpectralCentroidKHz": 0.91279
+    },
+    {
+      "TurnID": 8,
+      "FileName": "turn_08_Speaker2.wav",
+      "Speaker": "Speaker2",
+      "StartTimeS": 75.83,
+      "EndTimeS": 81.9,
+      "ClipDurationS": 6.07,
+      "ClusterID": 1,
+      "BestMatchName": "Speaker2",
+      "MatchScore": -15.002,
+      "MatchMargin": 8.02,
+      "LogRmsRatio": -0.25091,
+      "DelayMs": 0,
+      "SpectralCentroidKHz": 0.50695
+    },
+    {
+      "TurnID": 9,
+      "FileName": "turn_09_Speaker2.wav",
+      "Speaker": "Speaker2",
+      "StartTimeS": 85.46,
+      "EndTimeS": 94.61,
+      "ClipDurationS": 9.15,
+      "ClusterID": 1,
+      "BestMatchName": "Speaker2",
+      "MatchScore": -15.002,
+      "MatchMargin": 8.02,
+      "LogRmsRatio": -0.25111,
+      "DelayMs": 0,
+      "SpectralCentroidKHz": 0.54
+    },
+    {
+      "TurnID": 10,
+      "FileName": "turn_10_Speaker3.wav",
+      "Speaker": "Speaker3",
+      "StartTimeS": 101.66,
+      "EndTimeS": 110.43,
+      "ClipDurationS": 8.77,
+      "ClusterID": 2,
+      "BestMatchName": "Speaker3",
+      "MatchScore": -21.057,
+      "MatchMargin": 10.774,
+      "LogRmsRatio": -0.25263,
+      "DelayMs": 0,
+      "SpectralCentroidKHz": 0.77301
+    },
+    {
+      "TurnID": 11,
+      "FileName": "turn_11_Speaker3.wav",
+      "Speaker": "Speaker3",
+      "StartTimeS": 115.99,
+      "EndTimeS": 121.49,
+      "ClipDurationS": 5.5,
+      "ClusterID": 2,
+      "BestMatchName": "Speaker3",
+      "MatchScore": -21.057,
+      "MatchMargin": 10.774,
+      "LogRmsRatio": -0.2516,
+      "DelayMs": 0,
+      "SpectralCentroidKHz": 1.49842
+    }
+  ],
+  "speaker_clips": [
+    {
+      "Speaker": "Speaker1",
+      "FileName": "Speaker1_all_turns.wav",
+      "SpeechDurationS": 10.19,
+      "Turns": 4
+    },
+    {
+      "Speaker": "Speaker2",
+      "FileName": "Speaker2_all_turns.wav",
+      "SpeechDurationS": 33.33,
+      "Turns": 3
+    },
+    {
+      "Speaker": "Speaker3",
+      "FileName": "Speaker3_all_turns.wav",
+      "SpeechDurationS": 26.26,
+      "Turns": 4
+    }
+  ],
+  "speaker_timeline": {
+    "ordered_turns": [
+      "Turn 01  [  2.65s -  20.76s]  dur=18.11s  Speaker: Speaker2",
+      "Turn 02  [ 26.94s -  35.71s]  dur=8.77s  Speaker: Speaker3",
+      "Turn 03  [ 41.27s -  44.49s]  dur=3.22s  Speaker: Speaker3",
+      "Turn 04  [ 48.56s -  49.63s]  dur=1.07s  Speaker: Speaker1",
+      "Turn 05  [ 51.99s -  53.22s]  dur=1.23s  Speaker: Speaker1",
+      "Turn 06  [ 54.82s -  56.22s]  dur=1.40s  Speaker: Speaker1",
+      "Turn 07  [ 61.09s -  67.58s]  dur=6.49s  Speaker: Speaker1",
+      "Turn 08  [ 75.83s -  81.90s]  dur=6.07s  Speaker: Speaker2",
+      "Turn 09  [ 85.46s -  94.61s]  dur=9.15s  Speaker: Speaker2",
+      "Turn 10  [101.66s - 110.43s]  dur=8.77s  Speaker: Speaker3",
+      "Turn 11  [115.99s - 121.49s]  dur=5.50s  Speaker: Speaker3"
+    ],
+    "per_speaker": [
+      {
+        "Speaker": "Speaker1",
+        "Turns": 4,
+        "TotalSpeechS": 10.19,
+        "Intervals": "[48.56-49.63]  [51.99-53.22]  [54.82-56.22]  [61.09-67.58]"
+      },
+      {
+        "Speaker": "Speaker2",
+        "Turns": 3,
+        "TotalSpeechS": 33.33,
+        "Intervals": "[2.65-20.76]  [75.83-81.90]  [85.46-94.61]"
+      },
+      {
+        "Speaker": "Speaker3",
+        "Turns": 4,
+        "TotalSpeechS": 26.26,
+        "Intervals": "[26.94-35.71]  [41.27-44.49]  [101.66-110.43]  [115.99-121.49]"
+      }
+    ]
+  }
+}
